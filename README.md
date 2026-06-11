@@ -31,7 +31,7 @@ QR Generator
 pyinstaller --onefile --windowed --icon=assets/codigo-qr.ico --name=QRGenerator main.py
 ```
 
-Eliminar archivos por generacion de .exe
+Eliminar archivos por generación de .exe
 ```bash
 rm -rf build
 rm -rf dist
